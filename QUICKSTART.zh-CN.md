@@ -4,15 +4,9 @@
 
 ## 第一次试听
 
-在 GitHub 选择 **Code → Download ZIP**，解压整个目录。打开 MATLAB 和 Audio Toolbox，把 MATLAB 的当前文件夹设为包含 `TracePress.m`、`TracePressMono.m` 和 `+tpkit` 的目录。如果还在使用参赛版，先关闭旧窗口，在 **MATLAB 命令窗口**里运行以下命令。
+在 GitHub 选择 **Code → Download ZIP**，解压整个目录。打开 MATLAB 和 Audio Toolbox，把 MATLAB 的当前文件夹设为包含 `TracePress.m`、`TracePressMono.m` 和 `+tpkit` 的目录。
 
-```matlab
-clear classes
-which TracePress -all
-TracePress.demo()
-```
-
-确认最先列出的是新版文件。示例会自动拟合参考压缩器，应用参数，打开暂停的试听界面。完成计算后按 **Play**，打开循环，保持监听音量不变。
+示例会自动拟合参考压缩器，应用参数，打开暂停的试听界面。完成计算后按 **Play**，打开循环，保持监听音量不变。
 
 | 试听顺序 | 操作 | 听什么 |
 | --- | --- | --- |
