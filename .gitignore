@@ -1,0 +1,21 @@
+# MATLAB editor and native builds
+*.asv
+*.m~
+*.mex*
+*.vst3
+*.component
+*.vst
+*.dll
+*.dylib
+*.so
+testbench_*.m
+/codegen/
+/slprj/
+/tp[0-9a-f]*_*/
+.DS_Store
+
+# Keep measurements and local presets out of commits
+*.wav
+*.aiff
+*.flac
+/TracePress*.json
